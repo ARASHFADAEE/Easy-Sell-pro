@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>پاپ‌آپ سبد خرید و پرداخت</title>
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="demo-actions">
+        <button class="btn btn-primary" id="openCart">نمایش سبد خرید</button>
+        <button class="btn btn-secondary" id="openCheckout">نمایش فرم پرداخت</button>
+      </div>
+
+      <!-- Cart Modal -->
+      <div class="overlay" id="cartModal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-labelledby="cartTitle" aria-modal="true">
+          <div class="modal__header">
+            <div class="modal__titlewrap">
+              <button class="modal__close" data-close aria-label="بستن">×</button>
+              <h2 class="modal__title" id="cartTitle">سبد خرید شما</h2>
+            </div>
+            <div class="modal__summary">
+              <span>جمع کل:</span>
+              <strong>۱,۸۰۰,۰۰۰ تومان</strong>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="modal__body">
+            <div class="cart-item">
+              <button class="cart-item__remove" title="حذف">×</button>
+              <div class="cart-item__content">
+                <div class="cart-item__details">
+                  <div class="cart-item__title">آمادگی برای زایمان آگاهانه</div>
+                  <div class="cart-item__price">تومان ۱,۸۰۰,۰۰۰</div>
+                </div>
+                <div class="cart-item__image" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="coupon">
+              <input class="input" type="text" placeholder="کد تخفیف" aria-label="کد تخفیف" />
+              <button class="btn btn-muted">اعمال</button>
+            </div>
+          </div>
+
+          <div class="modal__footer">
+            <button class="btn btn-success btn-block">ثبت سفارش</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checkout Modal -->
+      <div class="overlay" id="checkoutModal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-labelledby="checkoutTitle" aria-modal="true">
+          <div class="modal__header">
+            <h2 class="modal__title" id="checkoutTitle">اطلاعات شما</h2>
+            <button class="modal__close" data-close aria-label="بستن">×</button>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="modal__body">
+            <form class="form" novalidate>
+              <label class="form__label">نام <span class="required">*</span>
+                <input class="input input--valid" type="text" placeholder="مثلاً مبین" value="mobin" />
+              </label>
+
+              <label class="form__label">نام خانوادگی <span class="required">*</span>
+                <input class="input input--valid" type="text" placeholder="مثلاً احمدی" value="az" />
+              </label>
+
+              <label class="form__label">تلفن <span class="required">*</span>
+                <input class="input input--valid" type="tel" placeholder="09123456789" value="09146973494" />
+              </label>
+
+              <div class="payment-box">
+                <label class="payment-option">
+                  <input type="radio" name="pay" checked />
+                  <span>پرداخت کیف پول | موجودی فعلی</span>
+                  <strong>۲۰۰,۰۰۰ تومان</strong>
+                </label>
+                <div class="payment-note">پرداخت با کیف پول.</div>
+              </div>
+
+              <div class="final-amount">مبلغ نهایی: <strong>۱,۸۰۰,۰۰۰ تومان</strong></div>
+            </form>
+          </div>
+
+          <div class="modal__footer modal__footer--split">
+            <button class="btn btn-success btn-block">پرداخت در لحظه</button>
+            <button class="btn btn-icon" aria-label="ادامه">➜</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="/assets/js/script.js"></script>
+  </body>
+  </html>
